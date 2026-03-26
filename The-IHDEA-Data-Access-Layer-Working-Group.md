@@ -10,6 +10,9 @@ This includes advancing and aligning key data access protocols such as:
 
 The goal is to make Heliophysics data more accessible, interoperable, and scalable across missions, institutions, and tools.
 
+## Read our Charter
+* [Charter](Charter-(TBD))
+
 ## Objectives
 
 The working group aims to:
