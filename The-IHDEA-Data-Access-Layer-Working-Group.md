@@ -41,6 +41,12 @@ How to join:
 * 📝 Registration form: (add Google Form or similar)
 * 💬 Or contact any of the WG leads directly
 
+## Participants
+
+Current list of participants 
+
+[Participants](Participants)
+
 ## Meetings
 * Frequency: Monthly (TBC)
 * Format: Remote
