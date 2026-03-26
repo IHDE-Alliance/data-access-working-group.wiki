@@ -8,3 +8,5 @@
   - [Resources](Resources)
 
 - [Charter (TBD)](Charter-(TBD))
+
+- [Participants](Participants)
