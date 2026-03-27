@@ -26,6 +26,7 @@ The working group aims to:
 * Identify gaps in current data access capabilities
 * Encourage collaboration between scientists, data providers, and engineers
 * Explore new data access protocols (e.g. streaming, cloud-native access)
+* Make recommendations (or endorsements?) about unifying standards that can help with interoperability (such as OpenAPI)
 
 ## Join the Working Group
 
