@@ -22,11 +22,12 @@ The working group aims to:
 
 * Improve and evolve existing data access protocols (HAPI, TAP, VSO)
 * Promote interoperability across Heliophysics and adjacent domains
+  * Make recommendations (or endorsements?) about unifying standards that can help with interoperability (such as OpenAPI)
+  * Capture best practices for mission / projects of varying sizes (large missions to cube sats and rockets)
 * Support adoption of standardised APIs at data centres
 * Identify gaps in current data access capabilities
 * Encourage collaboration between scientists, data providers, and engineers
 * Explore new data access protocols (e.g. streaming, cloud-native access)
-* Make recommendations (or endorsements?) about unifying standards that can help with interoperability (such as OpenAPI)
 
 ## Join the Working Group
 
