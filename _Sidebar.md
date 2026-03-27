@@ -1,6 +1,6 @@
 ## Pages
 
-- [The IHDEA Data Access Layer Working Group](The-IHDEA-Data-Access-Layer-Working-Group)
+- [The IHDEA Data Access Working Group](The-IHDEA-Data-Access-Working-Group)
   - [Overview](Overview)
   - [Objectives](Objectives)
   - [Join the Working Group](Join-the-Working-Group)
