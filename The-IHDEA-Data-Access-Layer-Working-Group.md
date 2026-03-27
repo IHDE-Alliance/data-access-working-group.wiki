@@ -14,7 +14,7 @@ The goal is to make Heliophysics data more accessible, interoperable, and scalab
 
 Our working group charter defines scope, goals, and deliverables.
 
-[Read the Charter](Charter-(TBD))
+* [Read the Charter](Charter-(TBD))
 
 ## Objectives
 
@@ -59,7 +59,7 @@ Survey in preparation..
 
 Current list of participants 
 
-[Participants](Participants)
+* [Participants](Participants)
 
 ## Meetings
 * Frequency: Monthly (TBC)
