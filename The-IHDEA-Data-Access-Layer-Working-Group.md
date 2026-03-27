@@ -44,6 +44,8 @@ How to join:
 ## Protocols Overview
 This page provides an overview of key protocols used in the community.
 
+* [Data Access Protocols Overview](Data-Access-Protocols-Overview)
+
 ## Survey Results (placeholder)
 A survey will be conducted to understand:
 
