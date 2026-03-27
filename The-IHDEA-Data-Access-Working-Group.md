@@ -1,6 +1,6 @@
 ## Overview 
 
-The IHDEA Data Access Layer [Working Group](https://ihdea.net/groups.html) focuses on improving how Heliophysics data is accessed, shared, and standardized across the global community.
+The IHDEA Data Access [Working Group](https://ihdea.net/groups.html) focuses on improving how Heliophysics data is accessed, shared, and standardized across the global community.
 
 This includes advancing and aligning key data access protocols such as:
 
