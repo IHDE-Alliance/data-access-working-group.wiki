@@ -41,6 +41,18 @@ How to join:
 * 📝 Registration form: (add Google Form or similar)
 * 💬 Or contact any of the WG leads directly
 
+## Protocols Overview
+This page provides an overview of key protocols used in the community.
+
+## Survey Results (placeholder)
+A survey will be conducted to understand:
+
+* Current protocol usage
+* Pain points
+* Desired improvements
+
+Survey in preparation..
+
 ## Participants
 
 Current list of participants 
