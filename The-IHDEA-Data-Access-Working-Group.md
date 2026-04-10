@@ -76,6 +76,7 @@ Proposal is to use a google forms survey like other working groups e.g
 * https://docs.google.com/forms/d/e/1FAIpQLSdC_nqSR1bhxzCoUzU0AX7cGTbjvOzdoo2vyrGMGRMGHPUv2A/viewform
 
 Proposed questions - WIP
+Doubt: is it better to focus on people providing data services and then people consuming data services. Split the questions based on that?
 
 **1. About the Respondent**
 
