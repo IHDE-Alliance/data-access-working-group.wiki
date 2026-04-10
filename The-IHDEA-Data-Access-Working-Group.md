@@ -215,7 +215,7 @@ Doubt: is it better to focus on people providing data services and then people c
 - Is the survey too long / too short?
 - Will responses be actionable?
 
-**Who to send survey to? (focus is data and tool providers, not necessarily scientists)
+**Who to send survey to? (focus is data and tool providers, not necessarily scientists)**
  - DASH and IHDEA email list would cover many people; covers: VSO, HAPI, lots of tool providers
  - tools providers (PySPDEAS, SunPy, Autoplot, etc)
  - possible specifics: Madrigal, HamSCI
