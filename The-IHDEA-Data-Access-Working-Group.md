@@ -215,6 +215,16 @@ Doubt: is it better to focus on people providing data services and then people c
 - Is the survey too long / too short?
 - Will responses be actionable?
 
+**Who to send survey to? (focus is data and tool providers, not necessarily scientists)
+ - DASH and IHDEA email list would cover many people; covers: VSO, HAPI, lots of tool providers
+ - tools providers (PySPDEAS, SunPy, Autoplot, etc)
+ - possible specifics: Madrigal, HamSCI
+ - data centers: VSO, CDAWeb, DKIST, LASP LISIRD, NOAA NESDIS, NOAA SWPC
+ - ESA contacts, CSA, JAXA, South Korean Space Agency, ISRA
+ - recent NASA missions: PUNCH, HelioSWARM, IMAP (LASP), PSP (APL), SunCET, MUSE, CMEX, TRACERS, CINEMA, SELINE
+ - ground based centers: Intermagnet, WDC, SuperMAG, SuperDARN
+ - IVOA community
+
 
 ## Participants
 
