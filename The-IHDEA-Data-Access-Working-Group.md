@@ -61,14 +61,159 @@ This page provides an overview of key protocols used in the community.
 
 * [Data Access Protocols Overview](Data-Access-Protocols-Overview)
 
-## Survey Results (placeholder)
-A survey will be conducted to understand:
+## IHDEA Data Access Working Group Survey (Draft)
 
-* Current protocol usage
-* Pain points
-* Desired improvements
+**Overview**
 
-Survey in preparation..
+This survey aims to understand the current Heliophysics data access landscape, identify gaps, and guide future improvements in protocols and interoperability. It also seeks to understand current barriers to adopting internationally recognised Data Access Standards, and what the community needs to support broader adoption.
+
+Your input will directly support the IHDEA Data Access Working Group objectives, including improving HAPI, TAP, VSO, exploring new approaches such as AI-assisted access and cloud-native data services, and promoting greater interoperability across the ecosystem.
+
+Estimated time: 5–10 minutes
+
+----
+Proposal is to use a google forms survey like other working groups e.g
+* https://docs.google.com/forms/d/e/1FAIpQLSdC_nqSR1bhxzCoUzU0AX7cGTbjvOzdoo2vyrGMGRMGHPUv2A/viewform
+
+Proposed questions - WIP
+
+**1. About the Respondent**
+
+**Role**
+- Scientist
+- Data provider
+- Engineer
+- Other (please specify)
+
+**Organisation / Project** (optional)
+
+**Experience with heliophysics data access**
+- Beginner
+- Intermediate
+- Advanced
+
+
+**2. Current Usage**
+
+**Which data access protocols do you currently use?**
+- HAPI
+- TAP
+- VSO
+- Other (please specify)
+
+**How frequently do you use these protocols?**
+- Daily
+- Weekly
+- Occasionally
+- Rarely
+
+**What tools or clients do you use?**
+- Free text response
+
+
+**3. Current Difficulties**
+
+**What are your biggest challenges with current data access approaches?**
+- Free text response
+
+**Rate the following (1 = poor, 5 = excellent):**
+- Ease of use
+- Documentation quality
+- Performance
+- Interoperability
+
+**Where do things typically break or slow you down?**
+- Free text response
+
+
+**4. Standards Adoption & Barriers**
+
+**How familiar are you with internationally recognised data access standards (e.g. HAPI, TAP, VSO)?**
+- Very familiar
+- Somewhat familiar
+- Aware but not using
+- Not familiar
+
+**Does your project/service implement any standardised data access protocols?**
+- Yes (fully)
+- Partially
+- No
+- Not sure
+
+**If not fully adopted, what are the main barriers?** (select all that apply)
+- Lack of time/resources
+- Complexity of implementation
+- Lack of clear documentation
+- Lack of perceived benefit
+- Existing legacy systems
+- Lack of community support
+- Other (please specify)
+
+**What would help you adopt existing standards?**
+- Better documentation
+- Reference implementations
+- Tooling / libraries
+- Training or workshops
+- Community support
+- Clearer benefits / use cases
+- Other (please specify)
+
+**Additional comments on standards adoption**
+- Free text response
+
+
+**5. Gaps & Needs**
+
+**What capabilities are currently missing in data access?**
+- Free text response
+
+**Which areas should be prioritised?**
+- Better APIs
+- Streaming access
+- Cloud-native access
+- AI integration
+- Interoperability improvements
+
+
+**6. Future Direction**
+
+**How interested are you in AI-assisted data access and analysis?**
+- Very interested
+- Somewhat interested
+- Not interested
+
+**Would machine-readable API descriptions (e.g. OpenAPI) improve usability?**
+- Yes
+- No
+- Not sure
+
+**Do you have ideas for new protocols or improvements?**
+- Free text response
+
+
+**7. Community & Collaboration**
+
+**Would you participate in the following?**
+- Office hours
+- GitHub discussions
+- Workshops / seminars
+
+**How should the community share knowledge, best practices, and requirements?**
+- Free text response
+
+
+**8. Final Comments**
+
+**Anything else you would like to add?**
+- Free text response
+
+
+**Notes for reviewers**
+- Are any key topics missing?
+- Are questions clear and unambiguous?
+- Is the survey too long / too short?
+- Will responses be actionable?
+
 
 ## Participants
 
