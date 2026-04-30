@@ -26,6 +26,7 @@ The working group aims to:
 * Improve and evolve existing data access protocols (HAPI, TAP, VSO)
 * Identify ways that existing services can connect capabilities with AI-based techniques for access and analysis
   * one example: OpenAPI can allow automated tools to more easily use a service
+  * Explore emerging standard aimed at making websites and services more compatible with LLMs and agents, enabling them to access data and interact with databases more easily. This is called the Model Context Protocol (MCP): https://modelcontextprotocol.io/docs/getting-started/intro
 * Promote interoperability across Heliophysics and adjacent domains
 * Provide a web presence for projects to learn about the existing data access ecosystem:
   * projects can publish their lessons learned and best practices for data access, distribution, etc
