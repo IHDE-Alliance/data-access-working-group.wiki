@@ -78,19 +78,20 @@ Proposal is to use a google forms survey like other working groups e.g
 
 Proposed questions - WIP
 Doubt: is it better to focus on people providing data services and then people consuming data services. Split the questions based on that?
-JI: Service providers is one audience. By people consuming data services, do we want to reach the scientific community using services to get data, or people building applications on top of data APIs? Perhaps we can broaden "service providers" to mean anyone who provides a service either implementing a data protocol or building an application on top of data APIs.
+JI: Data providers is one audience. By people consuming data services, do we want to reach the scientific community using services to get data, or people building applications on top of data APIs? Perhaps we can broaden "service providers" to mean anyone who provides a service either implementing a data protocol or building an application on top of data APIs.
 
 **1. About the Respondent**
 
-**Role**
+**My main interaction with data services is as a...**
 - Scientist
 - Data provider
 - Engineer
 - Other (please specify)
 
 **Organisation / Project** (optional)
+- Free text response
 
-**Experience with heliophysics data access**
+**Experience with heliophysics data services**
 - Beginner
 - Intermediate
 - Advanced
@@ -98,7 +99,7 @@ JI: Service providers is one audience. By people consuming data services, do we 
 
 **2. Current Usage**
 
-**Which data access protocols do you currently use?**
+**Which data access protocols do you currently use?** (select all that apply)
 - HAPI
 - TAP
 - VSO
