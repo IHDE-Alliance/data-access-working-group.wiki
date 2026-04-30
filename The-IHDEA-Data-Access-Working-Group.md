@@ -78,6 +78,7 @@ Proposal is to use a google forms survey like other working groups e.g
 
 Proposed questions - WIP
 Doubt: is it better to focus on people providing data services and then people consuming data services. Split the questions based on that?
+JI: Service providers is one audience. By people consuming data services, do we want to reach the scientific community using services to get data, or people building applications on top of data APIs? Perhaps we can broaden "service providers" to mean anyone who provides a service either implementing a data protocol or building an application on top of data APIs.
 
 **1. About the Respondent**
 
@@ -151,7 +152,7 @@ Doubt: is it better to focus on people providing data services and then people c
 - Lack of community support
 - Other (please specify)
 
-**What would help you adopt existing standards?**
+**What would help you adopt existing standards?** (select all that apply)
 - Better documentation
 - Reference implementations
 - Tooling / libraries
@@ -169,7 +170,7 @@ Doubt: is it better to focus on people providing data services and then people c
 **What capabilities are currently missing in data access?**
 - Free text response
 
-**Which areas should be prioritised?**
+**Which areas should be prioritised?** (select all that apply)
 - Better APIs
 - Streaming access
 - Cloud-native access
@@ -225,6 +226,7 @@ Doubt: is it better to focus on people providing data services and then people c
  - recent NASA missions: PUNCH, HelioSWARM, IMAP (LASP), PSP (APL), SunCET, MUSE, CMEX, TRACERS, CINEMA, SELINE
  - ground based centers: Intermagnet, WDC, SuperMAG, SuperDARN
  - IVOA community
+ - Helionauts
 
 
 ## Participants
