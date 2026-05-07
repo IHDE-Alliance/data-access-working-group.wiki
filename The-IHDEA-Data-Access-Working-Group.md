@@ -16,6 +16,8 @@ Our working group charter defines scope, goals, and deliverables.
 
 * [Read the Charter](Charter-(TBD))
 
+* Jon V's [potential survey concept](Other survey DRAFT)
+
 ## Objectives
 
 The overall aims of the working group are to:
