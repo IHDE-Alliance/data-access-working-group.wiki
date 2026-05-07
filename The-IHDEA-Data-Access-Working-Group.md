@@ -18,8 +18,11 @@ Our working group charter defines scope, goals, and deliverables.
 
 ## Objectives
 
-The working group aims to:
+The overall aims of the working group are to:
+* Promote interoperability across Heliophysics and adjacent domains
+* Encourage collaboration between scientists, data providers, and engineers
 
+To support these aims, activities of the working group will include:
 * Survey and understand existing data access landscape
 * Provide a forum for community members to exchange ideas on current capabilities and future directions
 * Identify gaps in current data access capabilities
@@ -27,7 +30,6 @@ The working group aims to:
 * Identify ways that existing services can connect capabilities with AI-based techniques for access and analysis
   * one example: OpenAPI can allow automated tools to more easily use a service
   * Explore emerging standard aimed at making websites and services more compatible with LLMs and agents, enabling them to access data and interact with databases more easily. This is called the Model Context Protocol (MCP): https://modelcontextprotocol.io/docs/getting-started/intro
-* Promote interoperability across Heliophysics and adjacent domains
 * Provide a web presence for projects to learn about the existing data access ecosystem:
   * projects can publish their lessons learned and best practices for data access, distribution, etc
   * allow existing data centers and projects to publish their data access needs and desirements in a public place that emphasizes interoperability benefits (existing services, clients that they get for free)
@@ -36,11 +38,12 @@ The working group aims to:
   * use GitHub for managing async community questions
   * offer a centralized office hours
   * seminar series (fused with office hours?)
-* Encourage collaboration between scientists, data providers, and engineers
 * Explore new data access protocols (e.g. streaming, cloud-native access)
 
-* To consider for the future:
-  * could potentially offer a self-grading mechanism for projects to rate themselves (IVOA has a compliance assessment scale); this would require lots of work on a list of criteria (maintenance, documentation, open source, licensing, adherence to standards, multiple uses exist)
+Activities to consider for the future:
+ * could potentially offer a self-grading mechanism for projects to rate themselves (IVOA has a compliance assessment scale); this would require lots of work on a list of criteria (maintenance, documentation, open source, licensing, adherence to standards, multiple uses exist)
+ * could serve as a connection point to other data access groups in astronomy and Earth science
+ * could serve in an advisory capacity to IHDEA standards working group when additional access mechanisms apply to become an endorsed standard
 
 
 ## Join the Working Group
