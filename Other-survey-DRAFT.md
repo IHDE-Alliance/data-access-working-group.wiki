@@ -150,6 +150,7 @@ For each item, choose one: **Implemented / Planning or evaluating / Use as a cli
 - SPASE registry or SPASE-related service
 - DAS2
 - CDAS web services
+- Model Context Protocol (MCP) Server for AI-assisted access
 - OpenAPI-described custom API
 - Cloud-native access pattern
 - Other relevant standard or protocol: ________
