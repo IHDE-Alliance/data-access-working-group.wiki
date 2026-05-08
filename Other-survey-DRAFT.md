@@ -27,8 +27,9 @@ Use branching after Question 1 if the survey platform supports it. The same resp
 
 Select all that apply.
 
-- A public heliophysics data archive or data center
-- A mission, instrument, model, or project data service
+- A national or public science data archive or data center
+- A national or regional space weather center
+- A mission (space- or ground-based), instrument, model, or project data service
 - A web API, search service, or middleware layer
 - A client library, analysis package, or command-line tool
 - A visualization, browse, or data discovery application
@@ -38,14 +39,15 @@ Select all that apply.
 - I mainly use these services rather than provide them
 - Other: ________
 
-### 2. Which heliophysics data or software areas are most relevant to your work?
+### 2. Which heliophysics data areas are most relevant to your work?
 
 Select all that apply.
 
-- In-situ time series
+- In-situ time series measurements
 - Solar images or image sequences
 - Spectra or spectrograms
 - Event lists or catalogs
+- Quick-look (rapid-response, forecast) data products
 - Ground-based observations
 - Space weather operations products
 - Model or simulation outputs
@@ -72,7 +74,7 @@ Select all that apply.
 Select all that apply.
 
 - Web interface
-- Direct file download
+- Direct file download (such as stfp, http)
 - Custom or project-specific API
 - HAPI
 - VSO
@@ -88,7 +90,7 @@ Select all that apply.
 
 ### 5. Which access methods are most important to your users today?
 
-Choose up to three.
+Choose up to five.
 
 - Simple file download
 - Time-range queries
@@ -103,24 +105,23 @@ Choose up to three.
 - Cross-archive or multi-instrument workflows
 - Other: ________
 
-### 6. What would make your service or software more interoperable in the next year?
+### 6. Over the next year, what changes do you expect for your service or software related to interoperability and standards-based data access?
 
-Choose up to three.
+Select all that apply.
 
-- Clear guidance on which standard to use for which data type or use case
-- Better examples showing end-to-end implementation
-- Reference servers, client libraries, or reusable middleware
-- Validation tools and compliance checks
-- Better documentation for existing standards
-- A shared registry of services and capabilities
-- More consistent metadata and units
-- Better integration with common analysis tools
-- Help mapping legacy systems to standard interfaces
-- Demonstrations of user demand or science impact
-- Funding, staffing, or management support
+- Our current service is stable, and we do not expect major access-interface changes.
+- We are evaluating which standards or access mechanisms best fit our data and users.
+- We plan to add one or more standard access mechanisms to an existing service.
+- We plan to improve, expand, or better document an existing standards-based interface.
+- We are building a new service and plan to incorporate established access standards from the start.
+- We are building a new service but do not currently plan to use existing data access standards.
+- We are migrating a legacy or custom service toward more standards-based access.
+- We are deprecating, replacing, or consolidating older access mechanisms.
+- We are not sure yet.
 - Other: ________
 
-### 7. What are the biggest barriers to adopting or improving standard data access interfaces?
+
+### 7. What are the biggest barriers to adopting standard data access interfaces?
 
 Choose up to five.
 
@@ -138,6 +139,26 @@ Choose up to five.
 - Unclear benefit to our users or sponsors
 - Standards do not cover capabilities we need
 - Other: ________
+
+
+### 7. What would make your service or software more interoperable in the next year?
+What improvements to existing standards would help you implement or maintain your systemsyour 
+
+Choose up to three.
+
+- Clear guidance on which standard to use for which data type or use case
+- Better examples showing end-to-end implementation
+- Reference servers, client libraries, or reusable middleware
+- Validation tools and compliance checks
+- Better documentation for existing standards
+- A shared registry of services and capabilities
+- More consistent metadata and units
+- Better integration with common analysis tools
+- Help mapping legacy systems to standard interfaces
+- Demonstrations of user demand or science impact
+- Funding, staffing, or management support
+- Other: ________
+
 
 ### 8. Which standards or protocols does your team currently implement, use, or evaluate?
 
@@ -161,7 +182,7 @@ Free text.
 
 Prompt: Please share concrete examples, such as easier client support, better discovery, reduced custom code, improved cross-archive access, or easier integration with analysis tools.
 
-### 10. Where do current standards fall short for your use case?
+### 10. Where do current standards fall short for your use cases?
 
 Free text.
 
@@ -196,7 +217,7 @@ Select all that apply.
 - One-on-one or small-group office hours
 - Public GitHub discussions or issue tracker
 - Mailing list
-- Slack, Zulip, Matrix, or similar chat
+- Slack, Matrix, Discord or similar chat
 - Recorded tutorials
 - Written implementation recipes
 - Conference splinter sessions or workshops
