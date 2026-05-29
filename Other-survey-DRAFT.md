@@ -283,7 +283,7 @@ Prompt: Share concerns, opportunities, use cases, lessons learned, or suggestion
 
 ---
 
-## Suggested Outreach Language
+## Outreach Language to Developers
 
 Subject: Help shape practical heliophysics data access standards
 
@@ -296,3 +296,11 @@ The survey should take about 8-10 minutes. Your input will help prioritize docum
 Survey link: [insert link]
 
 We also welcome new participants in the working group, including people who can share implementation experience, use cases, requirements, or lessons learned.
+
+
+---
+## Outreach Language to Project or Organizational Leaders
+
+Subject: Help forward survey to shape practical heliophysics data access standards
+
+[similar message but focused on getting the word out to developers under a leader's jurisdiction]
