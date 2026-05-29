@@ -283,24 +283,6 @@ Prompt: Share concerns, opportunities, use cases, lessons learned, or suggestion
 
 ---
 
-## Optional Short Version
-
-If the group wants a shorter survey for broad outreach, use only these questions:
-
-1. What do you provide or maintain?
-2. Which data/software areas are most relevant to your work?
-3. How do users currently access your data or capabilities?
-4. Which access methods are most important to your users today?
-5. What would make your service or software more interoperable in the next year?
-6. What are the biggest barriers to adopting or improving standard data access interfaces?
-7. Which standards or protocols does your team currently implement, use, or evaluate?
-8. What is one interoperability problem you wish the community would solve?
-9. How valuable would the proposed working-group activities be to you?
-10. What role do you expect AI-assisted tools to play in data access for your users?
-11. Would you like to participate in the IHDEA Data Access Working Group?
-
----
-
 ## Suggested Outreach Language
 
 Subject: Help shape practical heliophysics data access standards
