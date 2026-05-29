@@ -21,13 +21,14 @@ We provide a forum where data centers, missions, software projects, standards de
 ## Goals
 
 The working group will:
-
+<details>
 1. Increase adoption of interoperable data access standards by making them easier to understand, evaluate, and implement.
 2. Improve coordination among data providers, software developers, scientists, and related standards groups.
 3. Identify gaps in current access standards, tooling, documentation, and service practices.
 4. Support the evolution of existing protocols, including HAPI, VSO, TAP, and EPN-TAP, based on community experience.
 5. Help new and existing projects understand which access patterns are appropriate for their data, users, and operational constraints.
 6. Promote software and services that reduce duplicated effort and make multi-instrument and multi-archive science easier.
+</details>
 
 ## Near-Term Activities
 
