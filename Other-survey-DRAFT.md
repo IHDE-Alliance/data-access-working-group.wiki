@@ -105,20 +105,21 @@ Choose up to five.
 - Cross-archive or multi-instrument workflows
 - Other: ________
 
-### 6. Over the next year, what changes do you expect for your service or software related to interoperability and standards-based data access?
+### 6. Which standards or protocols does your team currently use?
 
-Select all that apply.
+Check all that apply.
 
-- Our current service is stable, and we do not expect major access-interface changes.
-- We are evaluating which standards or access mechanisms best fit our data and users.
-- We plan to add one or more standard access mechanisms to an existing service.
-- We plan to improve, expand, or better document an existing standards-based interface.
-- We are building a new service and plan to incorporate established access standards from the start.
-- We are building a new service but do not currently plan to use existing data access standards.
-- We are migrating a legacy or custom service toward more standards-based access.
-- We are deprecating, replacing, or consolidating older access mechanisms.
-- We are not sure yet.
-- Other: ________
+- HAPI
+- VSO
+- TAP
+- EPN-TAP
+- SPASE registry or SPASE-related service
+- DAS2
+- CDAS web services
+- Model Context Protocol (MCP) Server for AI-assisted access
+- OpenAPI-described custom API
+- Cloud-native access pattern
+- Other relevant standard or protocol: ________
 
 
 ### 7. What are the biggest barriers to adopting standard data access interfaces?
@@ -141,40 +142,22 @@ Choose up to five.
 - Other: ________
 
 
-### 7. What would make your service or software more interoperable in the next year?
-What improvements to existing standards would help you implement or maintain your systemsyour 
+### 8. Over the next year, what changes do you expect for your service or software related to interoperability and standards-based data access?
 
-Choose up to three.
+Select all that apply.
 
-- Clear guidance on which standard to use for which data type or use case
-- Better examples showing end-to-end implementation
-- Reference servers, client libraries, or reusable middleware
-- Validation tools and compliance checks
-- Better documentation for existing standards
-- A shared registry of services and capabilities
-- More consistent metadata and units
-- Better integration with common analysis tools
-- Help mapping legacy systems to standard interfaces
-- Demonstrations of user demand or science impact
-- Funding, staffing, or management support
+- Our current service is stable, and we do not expect major access-interface changes.
+- We are evaluating which standards or access mechanisms best fit our data and users.
+- We plan to add one or more standard access mechanisms to an existing service.
+- We plan to improve, expand, or better document an existing standards-based interface.
+- We are building a new service and plan to incorporate established access standards from the start.
+- We are building a new service but do not currently plan to use existing data access standards.
+- We are migrating a legacy or custom service toward more standards-based access.
+- We are deprecating, replacing, or consolidating older access mechanisms.
+- We are not sure yet.
 - Other: ________
 
 
-### 8. Which standards or protocols does your team currently implement, use, or evaluate?
-
-For each item, choose one: **Implemented / Planning or evaluating / Use as a client / Aware but not using / Not familiar / Not applicable**.
-
-- HAPI
-- VSO
-- TAP
-- EPN-TAP
-- SPASE registry or SPASE-related service
-- DAS2
-- CDAS web services
-- Model Context Protocol (MCP) Server for AI-assisted access
-- OpenAPI-described custom API
-- Cloud-native access pattern
-- Other relevant standard or protocol: ________
 
 ### 9. Where do current standards work well for you?
 
@@ -196,7 +179,7 @@ Prompt: A good answer can be small and practical. For example: "make time-range 
 
 ### 12. How valuable would the following working-group activities be to you?
 
-Use a 1-5 scale: **1 = Not useful, 5 = Very useful**.
+Select all that apply.
 
 - A plain-language guide to HAPI, VSO, TAP, EPN-TAP, and related access approaches
 - Decision guidance: which standard fits which use case
@@ -238,12 +221,11 @@ Rank your top five.
 - Identify gaps in current standards
 - Support cloud-native or large-volume access patterns
 - Support streaming or near-real-time access
-- Improve metadata consistency for access and discovery
 - Improve cross-archive workflows
 - Help providers prepare services for AI-assisted discovery, retrieval, and analysis
 - Build a public catalog of services, APIs, clients, and adopters
 
-### 15. Are machine-readable service descriptions useful for your project?
+### 15. How do you make your project descriptions machine-readable?
 
 Choose one.
 
@@ -254,7 +236,6 @@ Choose one.
 - Not useful for our service
 - Not applicable
 
-Optional follow-up: What would make machine-readable descriptions more useful for your users or software ecosystem? ________
 
 ### 16. What role do you expect AI-assisted tools to play in data access for your users?
 
@@ -271,21 +252,8 @@ Choose all that apply.
 - We do not expect AI-assisted tools to be relevant to our service
 - Other: ________
 
-Optional follow-up: What guidance, examples, or standards would make AI-assisted access safer and more useful? ________
 
-### 17. Do you have a near-term implementation need or opportunity?
-
-Choose one.
-
-- Yes, we are actively implementing or redesigning a service now
-- Yes, within the next 6-12 months
-- Possibly, but not yet planned
-- No near-term implementation plans
-- Not sure
-
-Optional follow-up: Briefly describe the service, standard, or capability involved. ________
-
-### 18. Would you like to participate in the IHDEA Data Access Working Group?
+### 17. Would you like to participate in the IHDEA Data Access Working Group?
 
 Select all that apply.
 
@@ -297,7 +265,7 @@ Select all that apply.
 - Maybe; send me more information
 - Not at this time
 
-### 19. Contact information
+### 18. Contact information
 
 Optional.
 
@@ -307,7 +275,7 @@ Optional.
 - Country/region: ________
 - May we follow up about your responses? Yes / No
 
-### 20. Anything else the working group should know?
+### 19. Anything else the working group should know?
 
 Free text.
 
