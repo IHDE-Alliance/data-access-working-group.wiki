@@ -18,13 +18,12 @@ The working group focuses on data access interfaces, service patterns, client su
 
 We provide a forum where data centers, missions, software projects, standards developers, and users can coordinate around practical access needs and interoperability gaps. We do not claim to own all Heliophysics data standards.
 
-## Goals
+## Objectives
 
 The working group will:
 
 ** [working on the goals still...] **
 
-<details>
 1. Support the evolution of existing protocols, including HAPI, VSO, TAP, and EPN-TAP, based on community requirements.
 
 1. Increase adoption of interoperable data access standards by making them easier to understand, evaluate, and implement.
@@ -32,7 +31,6 @@ The working group will:
 3. Identify gaps in current access standards, tooling, documentation, and service practices.
 5. Help new and existing projects understand which access patterns are appropriate for their data, users, and operational constraints.
 6. Promote software and services that reduce duplicated effort and make multi-instrument and multi-archive science easier.
-</details>
 
 ## Near-Term Activities
 
