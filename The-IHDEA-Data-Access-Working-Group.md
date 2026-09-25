@@ -30,7 +30,7 @@ Our working group charter defines scope, goals, and deliverables.
 
 ## Take the Community Survey
 
-Help us understand the heliophysics data access landscape and **shape its future**.
+Help us understand the current Heliophysics data access landscape and **shape its future**.
 
 * [Community-Survey](IHDEA-Data-Access-Working-Group-Community-Survey)
 
