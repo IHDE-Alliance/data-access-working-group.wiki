@@ -1,6 +1,4 @@
-# IHDEA Data Access Working Group Community Survey
-
-## Survey Introduction
+# Survey Introduction
 
 **Help shape practical, interoperable heliophysics data access.**
 
