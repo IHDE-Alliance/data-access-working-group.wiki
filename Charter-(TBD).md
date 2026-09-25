@@ -47,6 +47,4 @@ The group welcomes both sustained contributors and occasional participants who c
 
 The working group will operate under the IHDEA umbrella as a community forum with monthly online meetings, public notes when appropriate, and asynchronous discussion through a shared repository or mailing list. Specific deliverables and priorities will be set by the active membership and revisited periodically. We will report progress and findings annually at the IHDEA meeting.
 
-The working group operates within the International Heliophysics Data Environment Alliance (IHDEA) and contributes to the broader IHDEA goal of improving interoperability and reuse across Heliophysics data systems.
-
 Where appropriate, the working group will coordinate with the IHDEA Standards Working Group and other relevant community groups on the development, evolution, and adoption of data access standards.
