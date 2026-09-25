@@ -9,6 +9,5 @@
 
 - [Charter (TBD)](Charter-(TBD))
 
-- [Participants](Participants)
 
 - [Data Access Protocols Overview](Data-Access-Protocols-Overview)
