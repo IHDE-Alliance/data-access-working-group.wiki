@@ -30,9 +30,9 @@ Our working group charter defines scope, goals, and deliverables.
 
 ## Take the Community Survey
 
-Help us understand the existing heliophysics data access landscape, and we can improve.
+Help us understand the heliophysics data access landscape and **shape its future**.
 
-* [Community Survey]
+* [Community-Survey](IHDEA-Data-Access-Working-Group-Community-Survey)
 
 
 ## Join the Working Group
@@ -46,10 +46,7 @@ We actively welcome participation from across the heliophysics community, includ
 
 How to join:
 * 📧 Mailing list: (Coming Soon)
-* 💬 Or contact any of the WG leads directly:
-** Jon VandeGriff (JHU/APL), 
-** Jon Cook (Starion for ESA)
-** Jack Ireland (NASA)
+* 💬 Or contact any of the WG leads directly: Jon VandeGriff (JHU/APL), Jon Cook (Starion for ESA), Jack Ireland (NASA)
 
 ## Protocols Overview
 This page provides an overview of key protocols used in the community.
