@@ -10,18 +10,6 @@ This includes advancing and aligning key data access protocols such as:
 
 The goal is to make Heliophysics data more accessible, interoperable, and scalable across missions, institutions, and tools.
 
-## Scope
-
-The working group focuses on data access interfaces, service patterns, client support, implementation guidance, and interoperability practices for heliophysics and adjacent domains. Current areas of interest include:
-
-- Heliophysics API (HAPI)
-- Virtual Solar Observatory (VSO)
-- IVOA-based approaches, including TAP and EPN-TAP
-- Related registry, metadata, and discovery mechanisms when they affect data access
-- Emerging access patterns such as cloud-native data access, streaming, machine-readable API descriptions, and AI-assisted discovery, access and analysis
-
-We provide a forum where data centers, missions, software projects, standards developers, and users can coordinate around practical access needs and interoperability gaps. We do not claim to own all Heliophysics data standards.
-
 ## Charter
 
 Our working group charter defines scope, goals, and deliverables.
