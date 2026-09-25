@@ -7,7 +7,6 @@
   - [Data Access Protocols Overview](Data-Access-Protocols-Overview)
   - [Join the Working Group](Join-the-Working-Group)
   - [Meetings](Meetings)
-  - [Resources](Resources)
 
 
 
