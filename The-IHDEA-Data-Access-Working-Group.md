@@ -61,4 +61,4 @@ This page provides an overview of key protocols used in the community.
 * IHDEA: https://ihdea.net/
 * Other IHDEA Working groups: https://ihdea.net/groups.html
 * GitHub: https://github.com/ihde-alliance
-* Wiki: https://github.com/IHDE-Alliance/data-access-working-group/wiki
+* Wiki: https://github.com/IHDE-Alliance/data-access-working-group/wiki/The-IHDEA-Data-Access-Working-Group
