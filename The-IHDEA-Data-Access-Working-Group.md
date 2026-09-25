@@ -39,10 +39,10 @@ Help us understand the current Heliophysics data access landscape and **shape it
 
 We actively welcome participation from across the heliophysics community, including:
 
-* Scientists
+* Data providers & archive teams
+* Scientists & researchers
 * Research Software Engineers
-* Data providers
-* Infrastructure specialists
+* Infrastructure & service specialists
 
 How to join:
 * 📧 Mailing list: (Coming Soon)
