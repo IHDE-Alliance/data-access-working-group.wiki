@@ -19,3 +19,9 @@ Survey link: https://tally.so/r/J97Mj7
 
 ---
 
+<p align="center">
+  <img width="600" alt="IHDEA Data Access Community Survey"
+       src="https://github.com/user-attachments/assets/d03de6eb-6e68-4aae-a648-a873aaee4f22">
+</p>
+
+
