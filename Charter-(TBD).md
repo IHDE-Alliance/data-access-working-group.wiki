@@ -6,38 +6,22 @@ The IHDEA Data Access Working Group aims to make Heliophysics data easier to fin
 
 The group focuses on existing and emerging standards and implementation patterns that can improve interoperability and the community (data providers, software developers, and scientists) work across distributed heliophysics data systems with less custom code and less duplicated effort.
 
-## Scope
-
-The working group focuses on data access interfaces, service patterns, client support, implementation guidance, and interoperability practices for heliophysics and adjacent domains. Current areas of interest include:
-
-- Heliophysics API (HAPI)
-- Virtual Solar Observatory (VSO)
-- IVOA-based approaches, including TAP and EPN-TAP
-- Related registry, metadata, and discovery mechanisms when they affect data access
-- Emerging access patterns such as cloud-native data access, streaming, machine-readable API descriptions, and AI-assisted discovery, access and analysis
-
-We provide a forum where data centers, missions, software projects, standards developers, and users can coordinate around practical access needs and interoperability gaps. We do not claim to own all Heliophysics data standards.
-
 ## Objectives
 
-The working group will:
+The working group aims to:
 
-** [working on the goals still...] **
-
-1. Support the evolution of existing protocols, including HAPI, VSO, TAP, and EPN-TAP, based on community requirements.
-
-1. Increase adoption of interoperable data access standards by making them easier to understand, evaluate, and implement.
-2. Improve coordination among data providers, software developers, scientists, and related standards groups.
-3. Identify gaps in current access standards, tooling, documentation, and service practices.
-5. Help new and existing projects understand which access patterns are appropriate for their data, users, and operational constraints.
-6. Promote software and services that reduce duplicated effort and make multi-instrument and multi-archive science easier.
+1. **Support the evolution of existing data access protocols**, including HAPI, VSO, TAP, and EPN-TAP, in response to community requirements and emerging use cases.
+2. **Improve interoperability and adoption of data access standards** by making existing protocols and access patterns easier to understand, evaluate, implement, and use
+3. **Connect the community** by improving coordination among data providers, software developers, scientists, and related standards groups.
+4. **Identify gaps and emerging needs** in data access standards, tooling, documentation, and service practices, and explore new approaches to data access.
+5. **Help projects choose and adopt appropriate access solutions**, while promoting reusable software, services, and practices that reduce duplicated effort and make multi-instrument and multi-archive science easier.
 
 ## Near-Term Activities
 
 The working group will begin with a small set of practical activities that can deliver visible value to the community:
 
-- Maintain a public guide to heliophysics data access standards, including when to use each standard, examples, clients, validators, and implementation resources.
 - Survey data providers, service operators, and tool developers to understand current practices, pain points, adoption barriers, and priority needs.
+- Maintain a public guide to heliophysics data access standards, including when to use each standard, examples, clients, validators, and implementation resources.
 - Host regular community discussions, office hours, or tutorials for teams implementing or evaluating standard data access interfaces.
 - Collect implementation experiences, best practices, and lessons learned from projects that operate data services or build on them.
 - Track interoperability gaps and proposed improvements in a transparent community space such as GitHub.
@@ -48,7 +32,6 @@ The working group will begin with a small set of practical activities that can d
 
 Depending on community interest and available effort, the group may also:
 
-- Develop a lightweight self-assessment or maturity model for data access services.
 - Curate reference architectures or implementation recipes for common service types.
 - Recommend minimal service metadata, API documentation, or OpenAPI practices that make services easier to use by tools and automated systems.
 - Compare access needs across archive, mission, modeling, operations, and analysis-platform use cases.
@@ -63,3 +46,7 @@ The group welcomes both sustained contributors and occasional participants who c
 ## Operating Model
 
 The working group will operate under the IHDEA umbrella as a community forum with monthly online meetings, public notes when appropriate, and asynchronous discussion through a shared repository or mailing list. Specific deliverables and priorities will be set by the active membership and revisited periodically. We will report progress and findings annually at the IHDEA meeting.
+
+The working group operates within the International Heliophysics Data Environment Alliance (IHDEA) and contributes to the broader IHDEA goal of improving interoperability and reuse across Heliophysics data systems.
+
+Where appropriate, the working group will coordinate with the IHDEA Standards Working Group and other relevant community groups on the development, evolution, and adoption of data access standards.
